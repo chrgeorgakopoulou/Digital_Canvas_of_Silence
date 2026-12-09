@@ -1,5 +1,5 @@
-import React from 'react';
-import { ArrowRight, BookOpen, HeartHandshake, Shield, Sparkles } from 'lucide-react';
+import React, { useEffect, useRef, useState } from 'react';
+import { ArrowRight, BookOpen, CheckCircle2, HeartHandshake, RotateCcw, Shield, Sparkles } from 'lucide-react';
 import { IllustrationKey, SectionId, TranslationBundle } from '../types/app';
 import { ProgressSnapshot } from '../utils/progress';
 import {
@@ -13,9 +13,36 @@ interface HomeViewProps {
   t: TranslationBundle;
   progress: ProgressSnapshot;
   onNavigate: (section: SectionId) => void;
+  onResetProgress: () => void;
 }
 
-export const HomeView: React.FC<HomeViewProps> = ({ t, progress, onNavigate }) => {
+export const HomeView: React.FC<HomeViewProps> = ({
+  t,
+  progress,
+  onNavigate,
+  onResetProgress,
+}) => {
+  const [justReset, setJustReset] = useState(false);
+  const resetTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (resetTimerRef.current !== null) {
+        window.clearTimeout(resetTimerRef.current);
+      }
+    };
+  }, []);
+
+  const handleResetClick = () => {
+    onResetProgress();
+    setJustReset(true);
+    if (resetTimerRef.current !== null) {
+      window.clearTimeout(resetTimerRef.current);
+    }
+    resetTimerRef.current = window.setTimeout(() => {
+      setJustReset(false);
+    }, 4000);
+  };
   const topicCards: {
     id: string;
     target: SectionId;
@@ -51,7 +78,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ t, progress, onNavigate }) =
     },
     {
       id: 'ai',
-      target: 'ai-feelings',
+      target: 'ai-ethics',
       title: t.home.topicButtons.aiTitle,
       description: t.home.topicButtons.aiDesc,
       illustration: 'topic-ai-feelings',
@@ -145,10 +172,31 @@ export const HomeView: React.FC<HomeViewProps> = ({ t, progress, onNavigate }) =
               {t.home.progressSubtitle}
             </p>
           </div>
-          <div className="text-2xl font-display font-extrabold text-indigo-800 tabular-nums shrink-0">
-            {progress.overallPercent}%
+          <div className="flex flex-wrap items-center gap-3 shrink-0">
+            <button
+              type="button"
+              onClick={handleResetClick}
+              className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white hover:bg-indigo-50 text-indigo-900 border-2 border-indigo-300 hover:border-indigo-500 text-xs sm:text-sm font-extrabold shadow-xs transition-colors whitespace-nowrap shrink-0 focus-visible:ring-2 focus-visible:ring-indigo-700"
+            >
+              <RotateCcw className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{t.home.resetStudentButton}</span>
+            </button>
+            <div className="text-2xl font-display font-extrabold text-indigo-800 tabular-nums shrink-0">
+              {progress.overallPercent}%
+            </div>
           </div>
         </div>
+
+        {justReset && (
+          <p
+            role="status"
+            aria-live="polite"
+            className="mb-4 inline-flex items-center gap-2 bg-emerald-50 border border-emerald-300 text-emerald-950 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-bold"
+          >
+            <CheckCircle2 className="w-4 h-4 text-emerald-700 shrink-0" aria-hidden="true" />
+            <span>{t.home.resetStudentDone}</span>
+          </p>
+        )}
 
         <div
           className="w-full h-4 bg-white/80 border border-amber-300 rounded-full overflow-hidden mb-5"

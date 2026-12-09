@@ -4,7 +4,7 @@ export type SectionId =
   | 'home'
   | 'netiquette'
   | 'cyberbullying'
-  | 'ai-feelings'
+  | 'ai-ethics'
   | 'quiz'
   | 'promise'
   | 'discussions'
@@ -210,6 +210,9 @@ export interface TranslationBundle {
       resourcesCta: string;
       resourcesDesc: string;
     };
+    schoolCredit: string;
+    resetStudentButton: string;
+    resetStudentDone: string;
   };
   netiquette: {
     heading: string;

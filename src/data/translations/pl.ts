@@ -3,7 +3,7 @@ import { TranslationBundle } from '../../types/app';
 export const plTranslations: TranslationBundle = {
   code: 'pl',
   languageName: 'Polski',
-  projectTitle: 'AI-motions: The Digital Canvas of Silence',
+  projectTitle: 'Digital with Respect',
   projectTag: 'Europejski projekt Erasmus+ SILENT',
   welcome: {
     heading: 'Wybierz swój język',
@@ -15,7 +15,7 @@ export const plTranslations: TranslationBundle = {
     home: 'Start',
     netiquette: 'Karty Netykiety',
     cyberbullying: 'Co byś zrobił?',
-    aiFeelings: 'Uczucia i AI',
+    aiFeelings: 'Laboratorium AI',
     quiz: 'Mini Quiz',
     promise: 'Obietnica',
     discussions: 'Dyskusje',
@@ -40,8 +40,8 @@ export const plTranslations: TranslationBundle = {
       kindnessDesc: 'Odkryj 15 interaktywnych kart, zbadaj swój cyfrowy ślad i poznaj strony przyjazne dla Twojego wieku.',
       safetyTitle: 'Bezpieczeństwo cyfrowe',
       safetyDesc: 'Przećwicz metodę STOP – CLOSE – TELL, zasady bezpiecznych gier i znajomości oraz 5 historii o cyberprzemocy.',
-      aiTitle: 'Ludzkie uczucia i AI',
-      aiDesc: 'Odróżniaj ludzkie uczucia od obrazów AI i sprawdzaj w sieci fałszywe wiadomości.',
+      aiTitle: 'Laboratorium Etyki AI – Odpowiedzialne i Etyczne Korzystanie ze Sztucznej Inteligencji',
+      aiDesc: 'Odkryj 10 interaktywnych modułów o możliwościach AI, dylematach etycznych, detektywie faktów, sprawiedliwości, prywatności, 13 Złotych Zasadach i Misji Ambasadora.',
       challengesTitle: 'Wypróbuj wyzwania',
       challengesDesc: 'Rozwiąż 16-pytaniowy mini quiz bez limitu czasu i stwórz własną obietnicę cyfrowej życzliwości.',
     },
@@ -53,6 +53,9 @@ export const plTranslations: TranslationBundle = {
       resourcesCta: 'Zaufane Źródła',
       resourcesDesc: 'Sprawdzone europejskie i międzynarodowe strony dla uczniów, nauczycieli i rodzin.',
     },
+    schoolCredit: 'Ta strona została stworzona przez 32. Szkołę Podstawową w Pireusie – Pracownię Informatyczną.',
+    resetStudentButton: 'Nowy uczeń / Resetuj',
+    resetStudentDone: 'Gotowe dla kolejnego ucznia — postęp został zresetowany z zachowaniem pełnej anonimowości.',
   },
   netiquette: {
     heading: 'Wizualne Karty Netykiety',
@@ -982,7 +985,7 @@ export const plTranslations: TranslationBundle = {
     previewHeading: 'Moja Cyfrowa Obietnica',
     previewEmpty: 'Wybierz 3 działania z listy obok, aby zobaczyć swoją spersonalizowaną obietnicę.',
     previewLead: 'W świecie online wybieram budowanie przestrzeni szacunku, bezpieczeństwa i uczciwości:',
-    previewFooter: 'Erasmus+ SILENT · AI-motions: The Digital Canvas of Silence',
+    previewFooter: 'Erasmus+ SILENT · Digital with Respect',
     resetButton: 'Wyczyść wybory',
     completedNote: 'Twoja obietnica jest gotowa! Możesz ją przeczytać lub zmienić w każdej chwili.',
     actions: [

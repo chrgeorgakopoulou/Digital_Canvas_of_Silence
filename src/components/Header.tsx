@@ -25,7 +25,7 @@ export const Header: React.FC<HeaderProps> = ({
     { id: 'home', label: t.nav.home },
     { id: 'netiquette', label: t.nav.netiquette },
     { id: 'cyberbullying', label: t.nav.cyberbullying },
-    { id: 'ai-feelings', label: t.nav.aiFeelings },
+    { id: 'ai-ethics', label: t.nav.aiFeelings },
     { id: 'quiz', label: t.nav.quiz },
     { id: 'promise', label: t.nav.promise },
     { id: 'discussions', label: t.nav.discussions },
@@ -43,14 +43,14 @@ export const Header: React.FC<HeaderProps> = ({
         <button
           type="button"
           onClick={() => handleSelectNav('home')}
-          className="inline-flex items-center gap-2.5 font-display text-lg sm:text-xl font-extrabold text-amber-300 tracking-tight whitespace-nowrap shrink-0 hover:text-white transition-colors"
+          className="inline-flex items-center gap-2 font-display text-base sm:text-lg font-extrabold text-amber-300 tracking-tight whitespace-nowrap shrink-0 hover:text-white transition-colors"
         >
           <img
             src={PROJECT_LOGO_SRC}
             alt={t.footer.projectLogoAlt}
-            className="w-10 h-10 rounded-full object-cover bg-white p-0.5 border border-amber-300/80 shadow-sm shrink-0"
+            className="w-9 h-9 sm:w-10 sm:h-10 rounded-full object-cover bg-white p-0.5 border border-amber-300/80 shadow-sm shrink-0"
           />
-          <span>AI-motions</span>
+          <span>Digital with Respect</span>
         </button>
 
         <nav
@@ -77,8 +77,8 @@ export const Header: React.FC<HeaderProps> = ({
           })}
         </nav>
 
-        <div className="flex items-center gap-2 shrink-0">
-          <div className="flex items-center gap-1.5 bg-white/15 border border-white/25 rounded-xl px-2.5 py-1.5">
+        <div className="flex items-center gap-2 shrink-0 min-w-0">
+          <div className="flex items-center gap-1.5 bg-white/15 border border-white/25 rounded-xl px-2 sm:px-2.5 py-1.5 min-w-0">
             <Globe className="w-4 h-4 text-amber-300 shrink-0" aria-hidden="true" />
             <label htmlFor="global-language-select" className="sr-only">
               {t.nav.changeLanguage}
@@ -88,7 +88,7 @@ export const Header: React.FC<HeaderProps> = ({
               value={language}
               onChange={(e) => onChangeLanguage(e.target.value as LanguageCode)}
               aria-label={t.nav.changeLanguage}
-              className="bg-transparent text-sm font-bold text-white focus:outline-none cursor-pointer pr-1 [&>option]:text-slate-900"
+              className="bg-transparent text-xs sm:text-sm font-bold text-white focus:outline-none cursor-pointer pr-1 max-w-[130px] sm:max-w-none truncate [&>option]:text-slate-900"
             >
               {LANGUAGE_OPTIONS.map((opt) => (
                 <option key={opt.code} value={opt.code}>

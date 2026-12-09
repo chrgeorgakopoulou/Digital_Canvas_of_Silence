@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import {
   Check,
   CheckCircle2,
+  ExternalLink,
   Eye,
   Footprints,
   Gamepad2,
@@ -34,6 +35,12 @@ const PEGI_BADGE_STYLES: Record<'3' | '7' | '12' | '16', string> = {
   '7': 'bg-teal-600 text-white border-teal-800',
   '12': 'bg-amber-400 text-slate-950 border-amber-600',
   '16': 'bg-rose-600 text-white border-rose-800',
+};
+
+const SAFE_SEARCH_URLS: Record<string, string> = {
+  Kiddle: 'https://www.kiddle.co/',
+  Swiggle: 'https://swiggle.org.uk/',
+  KidRex: 'https://www.alarms.org/kidrex/',
 };
 
 function renderFootprintIcon(icon: 'game' | 'app' | 'message' | 'search'): React.ReactNode {
@@ -377,15 +384,29 @@ export const NetiquetteCardsView: React.FC<NetiquetteCardsViewProps> = ({
             <p className="text-sm sm:text-base text-slate-800 leading-relaxed">
               {footprint.safeSearchDescription}
             </p>
-            <div className="flex flex-wrap gap-2 pt-1">
-              {footprint.safeSearchTools.map((tool) => (
-                <span
-                  key={tool}
-                  className="px-3.5 py-1.5 rounded-xl bg-emerald-800 text-white text-sm font-extrabold"
-                >
-                  {tool}
-                </span>
-              ))}
+            <div className="flex flex-wrap gap-2.5 pt-1">
+              {footprint.safeSearchTools.map((tool) => {
+                const url = SAFE_SEARCH_URLS[tool];
+                return url ? (
+                  <a
+                    key={tool}
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white text-sm font-extrabold border-2 border-emerald-950/30 shadow-xs hover:-translate-y-0.5 transition-all duration-150 focus-visible:ring-2 focus-visible:ring-indigo-700"
+                  >
+                    <span>{tool}</span>
+                    <ExternalLink className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  </a>
+                ) : (
+                  <span
+                    key={tool}
+                    className="px-3.5 py-2 rounded-xl bg-emerald-800 text-white text-sm font-extrabold"
+                  >
+                    {tool}
+                  </span>
+                );
+              })}
             </div>
           </div>
 

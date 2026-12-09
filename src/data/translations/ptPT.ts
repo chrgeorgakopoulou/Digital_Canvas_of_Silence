@@ -3,7 +3,7 @@ import { TranslationBundle } from '../../types/app';
 export const ptPTTranslations: TranslationBundle = {
   code: 'pt-PT',
   languageName: 'Português (Portugal)',
-  projectTitle: 'AI-motions: The Digital Canvas of Silence',
+  projectTitle: 'Digital with Respect',
   projectTag: 'Projeto europeu Erasmus+ SILENT',
   welcome: {
     heading: 'Escolhe o teu idioma',
@@ -15,7 +15,7 @@ export const ptPTTranslations: TranslationBundle = {
     home: 'Início',
     netiquette: 'Gentileza',
     cyberbullying: 'O que farias?',
-    aiFeelings: 'Emoções e IA',
+    aiFeelings: 'Laboratório IA',
     quiz: 'Questionário',
     promise: 'Compromisso',
     discussions: 'Debate',
@@ -40,8 +40,8 @@ export const ptPTTranslations: TranslationBundle = {
       kindnessDesc: 'Descobre 15 cartões, explora a tua pegada digital e conhece espaços adequados à tua idade.',
       safetyTitle: 'Segurança digital',
       safetyDesc: 'Pratica PARAR – FECHAR – CONTAR, regras de jogos/amigos online e 5 cenários de ciberbullying.',
-      aiTitle: 'Sentimentos humanos e IA',
-      aiDesc: 'Distingue emoções humanas, imagens geradas por IA e notícias falsas online.',
+      aiTitle: 'Laboratório de Ética da IA – Uso Responsável e Ético da Inteligência Artificial',
+      aiDesc: 'Explora 10 módulos interativos sobre limites da IA, dilemas éticos, verificação de factos, justiça, privacidade, 13 Regras de Ouro e Missão de Embaixador.',
       challengesTitle: 'Experimentar os desafios',
       challengesDesc: 'Responde ao miniquestionário de 16 perguntas sem cronómetro e cria o teu compromisso.',
     },
@@ -53,6 +53,9 @@ export const ptPTTranslations: TranslationBundle = {
       resourcesCta: 'Recursos de Confiança',
       resourcesDesc: 'Sítios web europeus e internacionais recomendados para estudantes, professores e famílias.',
     },
+    schoolCredit: 'Esta página web foi criada pela 32.ª Escola Primária do Pireu – Laboratório de Informática.',
+    resetStudentButton: 'Novo aluno / Reiniciar',
+    resetStudentDone: 'Pronto para o próximo aluno — o percurso foi reiniciado com total anonimato.',
   },
   netiquette: {
     heading: 'Cartões Visuais de Netiqueta',
@@ -982,7 +985,7 @@ export const ptPTTranslations: TranslationBundle = {
     previewHeading: 'O Meu Compromisso Digital',
     previewEmpty: 'Seleciona 3 ações positivas na lista para veres o teu compromisso completo aqui.',
     previewLead: 'Quando estou online, escolho construir um espaço de respeito, segurança e verdade:',
-    previewFooter: 'Erasmus+ SILENT · AI-motions: The Digital Canvas of Silence',
+    previewFooter: 'Erasmus+ SILENT · Digital with Respect',
     resetButton: 'Recomeçar escolhas',
     completedNote: 'O teu compromisso está completo! Podes alterá-lo quando quiseres.',
     actions: [

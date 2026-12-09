@@ -3,7 +3,7 @@ import { TranslationBundle } from '../../types/app';
 export const enTranslations: TranslationBundle = {
   code: 'en',
   languageName: 'English',
-  projectTitle: 'AI-motions: The Digital Canvas of Silence',
+  projectTitle: 'Digital with Respect',
   projectTag: 'Erasmus+ SILENT European Project',
   welcome: {
     heading: 'Choose your language',
@@ -15,7 +15,7 @@ export const enTranslations: TranslationBundle = {
     home: 'Home',
     netiquette: 'Kindness Cards',
     cyberbullying: 'What Would You Do?',
-    aiFeelings: 'Feelings & AI',
+    aiFeelings: 'AI Ethics Lab',
     quiz: 'Mini Quiz',
     promise: 'Promise',
     discussions: 'Discuss',
@@ -40,8 +40,8 @@ export const enTranslations: TranslationBundle = {
       kindnessDesc: 'Discover 15 interactive cards, explore your digital footprint, and check age-friendly spaces.',
       safetyTitle: 'Digital safety',
       safetyDesc: 'Practise STOP – CLOSE – TELL, gaming & online friend rules, and 5 cyberbullying scenarios.',
-      aiTitle: 'Human feelings and AI',
-      aiDesc: 'Spot the difference between human emotions, AI images, and online fake news.',
+      aiTitle: 'AI Ethics Lab – Responsible and Ethical Use of Artificial Intelligence',
+      aiDesc: 'Explore 10 interactive labs on AI limits, ethical dilemmas, fact-checking, fairness, privacy, 13 Golden Rules, and your Ambassador Mission.',
       challengesTitle: 'Try the challenges',
       challengesDesc: 'Play the 16-question untimed mini quiz and build your personal kindness promise.',
     },
@@ -53,6 +53,9 @@ export const enTranslations: TranslationBundle = {
       resourcesCta: 'Trusted Resources',
       resourcesDesc: 'Safe European and international websites for students, teachers, and families.',
     },
+    schoolCredit: 'This website was created by the 32nd Primary School of Piraeus – Computer Lab.',
+    resetStudentButton: 'New student / Reset',
+    resetStudentDone: 'Ready for the next student — progress has been reset with full anonymity.',
   },
   netiquette: {
     heading: 'Visual Netiquette Cards',
@@ -982,7 +985,7 @@ export const enTranslations: TranslationBundle = {
     previewHeading: 'My Personal Digital Promise',
     previewEmpty: 'Pick 3 actions from the list to see your promise appear here.',
     previewLead: 'In the digital world, I choose to help build a space of respect, safety, and honesty:',
-    previewFooter: 'Erasmus+ SILENT · AI-motions: The Digital Canvas of Silence',
+    previewFooter: 'Erasmus+ SILENT · Digital with Respect',
     resetButton: 'Clear selection',
     completedNote: 'Your promise is ready! You can read it through or swap choices whenever you like.',
     actions: [

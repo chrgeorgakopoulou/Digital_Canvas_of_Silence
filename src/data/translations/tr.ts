@@ -3,7 +3,7 @@ import { TranslationBundle } from '../../types/app';
 export const trTranslations: TranslationBundle = {
   code: 'tr',
   languageName: 'Türkçe',
-  projectTitle: 'AI-motions: The Digital Canvas of Silence',
+  projectTitle: 'Digital with Respect',
   projectTag: 'Erasmus+ SILENT Avrupa Projesi',
   welcome: {
     heading: 'Dilini seç',
@@ -15,7 +15,7 @@ export const trTranslations: TranslationBundle = {
     home: 'Ana Sayfa',
     netiquette: 'Nezaket Kartları',
     cyberbullying: 'Ne Yapardın?',
-    aiFeelings: 'Duygular ve YZ',
+    aiFeelings: 'YZ Etik Lab',
     quiz: 'Mini Test',
     promise: 'Sözüm',
     discussions: 'Tartışma',
@@ -40,8 +40,8 @@ export const trTranslations: TranslationBundle = {
       kindnessDesc: '15 etkileşimli kartı keşfet, dijital ayak izini incele ve yaşına uygun güvenli alanları tanı.',
       safetyTitle: 'Dijital güvenlik',
       safetyDesc: 'DUR – KAPAT – ANLAT yöntemini, oyun ve arkadaşlık kurallarını ve 5 siber zorbalık senaryosunu uygula.',
-      aiTitle: 'İnsan duyguları ve Yapay Zekâ',
-      aiDesc: 'İnsan duyguları ile YZ görsellerini ve internetteki sahte haberleri ayırt etmeyi öğren.',
+      aiTitle: 'Yapay Zekâ Etik Laboratuvarı – Yapay Zekânın Sorumlu ve Etik Kullanımı',
+      aiDesc: 'Yapay zekânın sınırları, etik ikilemler, doğruluk dedektifi, adalet, gizlilik, 13 Altın Kural ve Elçi Görevini 10 etkileşimli modülde keşfet.',
       challengesTitle: 'Görevleri dene',
       challengesDesc: 'Süresiz 16 soruluk mini testi çöz ve kendi dijital nezaket sözünü oluştur.',
     },
@@ -53,6 +53,9 @@ export const trTranslations: TranslationBundle = {
       resourcesCta: 'Güvenilir Kaynaklar',
       resourcesDesc: 'Öğrenciler, öğretmenler ve aileler için onaylı Avrupa ve uluslararası web siteleri.',
     },
+    schoolCredit: 'Bu web sitesi Pire 32. İlkokulu – Bilişim Teknolojileri Laboratuvarı tarafından hazırlanmıştır.',
+    resetStudentButton: 'Yeni öğrenci / Sıfırla',
+    resetStudentDone: 'Bir sonraki öğrenci için hazır — ilerleme tamamen anonim şekilde sıfırlandı.',
   },
   netiquette: {
     heading: 'Görsel Dijital Nezaket (Netiket) Kartları',
@@ -982,7 +985,7 @@ export const trTranslations: TranslationBundle = {
     previewHeading: 'Kişisel Dijital Sözüm',
     previewEmpty: 'Sözünü burada görmek için listeden 3 olumlu adım seç.',
     previewLead: 'Çevrimiçi dünyada saygı, güvenlik ve dürüstlük dolu bir alan kurmayı seçiyorum:',
-    previewFooter: 'Erasmus+ SILENT · AI-motions: The Digital Canvas of Silence',
+    previewFooter: 'Erasmus+ SILENT · Digital with Respect',
     resetButton: 'Seçimleri sıfırla',
     completedNote: 'Sözün hazır! İstediğin zaman okuyabilir veya seçimlerini değiştirebilirsin.',
     actions: [

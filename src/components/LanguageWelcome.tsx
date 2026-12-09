@@ -69,7 +69,7 @@ export const LanguageWelcome: React.FC<LanguageWelcomeProps> = ({ onSelectLangua
 
         <div>
           <h1 className="font-display text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3">
-            AI-motions: The Digital Canvas of Silence
+            Digital with Respect
           </h1>
 
           <p className="text-base sm:text-lg text-slate-800 font-medium leading-relaxed max-w-4xl">

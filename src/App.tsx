@@ -19,7 +19,7 @@ import { Header } from './components/Header';
 import { HomeView } from './components/HomeView';
 import { NetiquetteCardsView } from './components/NetiquetteCardsView';
 import { CyberbullyingView } from './components/CyberbullyingView';
-import { HumanFeelingsAiView } from './components/HumanFeelingsAiView';
+import { AiEthicsLabView } from './components/aiEthics/AiEthicsLabView';
 import { MiniQuizView } from './components/MiniQuizView';
 import { KindnessPromiseView } from './components/KindnessPromiseView';
 import { DiscussionStartersView } from './components/DiscussionStartersView';
@@ -127,6 +127,13 @@ export default function App() {
     setSelectedPromises([]);
   };
 
+  const handleResetAllProgress = () => {
+    setFlippedCards(new Set());
+    setCompletedScenarios(new Set());
+    setQuizAnswers({});
+    setSelectedPromises([]);
+  };
+
   return (
     <div className="relative min-h-screen text-slate-900 flex flex-col">
       <PlayfulBackdrop />
@@ -140,7 +147,12 @@ export default function App() {
 
       <main className="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-8 sm:py-10">
         {activeSection === 'home' && (
-          <HomeView t={t} progress={progress} onNavigate={handleNavigate} />
+          <HomeView
+            t={t}
+            progress={progress}
+            onNavigate={handleNavigate}
+            onResetProgress={handleResetAllProgress}
+          />
         )}
         {activeSection === 'netiquette' && (
           <NetiquetteCardsView
@@ -156,7 +168,7 @@ export default function App() {
             onCompleteScenario={handleCompleteScenario}
           />
         )}
-        {activeSection === 'ai-feelings' && <HumanFeelingsAiView t={t} />}
+        {activeSection === 'ai-ethics' && <AiEthicsLabView language={language} />}
         {activeSection === 'quiz' && (
           <MiniQuizView
             t={t}
@@ -205,7 +217,12 @@ export default function App() {
             </div>
           </div>
 
-          <p className="text-sm">{t.footer.erasmusLine}</p>
+          <div className="space-y-1.5">
+            <p className="text-sm">{t.footer.erasmusLine}</p>
+            {activeSection === 'home' && (
+              <p className="text-xs text-indigo-200/90">{t.home.schoolCredit}</p>
+            )}
+          </div>
         </div>
       </footer>
     </div>

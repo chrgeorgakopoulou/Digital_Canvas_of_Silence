@@ -3,7 +3,7 @@ import { TranslationBundle } from '../../types/app';
 export const elTranslations: TranslationBundle = {
   code: 'el',
   languageName: 'Ελληνικά',
-  projectTitle: 'AI-motions: The Digital Canvas of Silence',
+  projectTitle: 'Digital with Respect',
   projectTag: 'Ευρωπαϊκό πρόγραμμα Erasmus+ SILENT',
   welcome: {
     heading: 'Διάλεξε τη γλώσσα σου',
@@ -15,7 +15,7 @@ export const elTranslations: TranslationBundle = {
     home: 'Αρχική',
     netiquette: 'Κάρτες Καλοσύνης',
     cyberbullying: 'Τι θα έκανες;',
-    aiFeelings: 'Συναισθήματα & ΤΝ',
+    aiFeelings: 'Εργαστήριο ΤΝ',
     quiz: 'Μίνι Κουίζ',
     promise: 'Υπόσχεση',
     discussions: 'Συζήτηση',
@@ -40,8 +40,8 @@ export const elTranslations: TranslationBundle = {
       kindnessDesc: 'Ανακάλυψε 15 κάρτες, εξερεύνησε το ψηφιακό σου αποτύπωμα και δες κατάλληλο περιεχόμενο ηλικίας.',
       safetyTitle: 'Ψηφιακή ασφάλεια',
       safetyDesc: 'Εξάσκησε το ΣΤΑΜΑΤΑ – ΚΛΕΙΣΕ – ΠΕΣ, κανόνες παιχνιδιών/φίλων και 5 σενάρια εκφοβισμού.',
-      aiTitle: 'Ανθρώπινα συναισθήματα και ΤΝ',
-      aiDesc: 'Ξεχώρισε τα ανθρώπινα συναισθήματα, τις εικόνες ΤΝ και τις ψευδείς ειδήσεις (fake news).',
+      aiTitle: 'Εργαστήριο Ηθικής και Υπεύθυνης Χρήσης της Τεχνητής Νοημοσύνης',
+      aiDesc: 'Εξερεύνησε 10 διαδραστικές ενότητες για τα όρια της ΤΝ, ηθικά διλήμματα, έλεγχο ειδήσεων, δικαιοσύνη, ιδιωτικότητα, τους 13 Χρυσούς Κανόνες και την Αποστολή Πρεσβευτή.',
       challengesTitle: 'Δοκίμασε τις προκλήσεις',
       challengesDesc: 'Παίξε το μίνι κουίζ 16 ερωτήσεων χωρίς χρονόμετρο και φτιάξε τη δική σου υπόσχεση.',
     },
@@ -53,6 +53,9 @@ export const elTranslations: TranslationBundle = {
       resourcesCta: 'Αξιόπιστες Πηγές',
       resourcesDesc: 'Ασφαλείς ευρωπαϊκοί και διεθνείς ιστότοποι για μαθητές, εκπαιδευτικούς και οικογένειες.',
     },
+    schoolCredit: 'Η ιστοσελίδα αυτή είναι φτιαγμένη από το 32ο Δημοτικό Σχολείο Πειραιά – Εργαστήριο Πληροφορικής.',
+    resetStudentButton: 'Νέος μαθητής / Επαναφορά',
+    resetStudentDone: 'Έτοιμο για το επόμενο παιδί — η διαδρομή μηδενίστηκε με πλήρη ανωνυμία.',
   },
   netiquette: {
     heading: 'Κάρτες Ψηφιακής Συμπεριφοράς (Netiquette)',
@@ -982,7 +985,7 @@ export const elTranslations: TranslationBundle = {
     previewHeading: 'Η Προσωπική μου Ψηφιακή Υπόσχεση',
     previewEmpty: 'Διάλεξε 3 δράσεις από τη λίστα για να εμφανιστεί εδώ η υπόσχεσή σου.',
     previewLead: 'Στον ψηφιακό κόσμο, επιλέγω να χτίζω έναν χώρο σεβασμού, ασφάλειας και ειλικρίνειας:',
-    previewFooter: 'Erasmus+ SILENT · AI-motions: The Digital Canvas of Silence',
+    previewFooter: 'Erasmus+ SILENT · Digital with Respect',
     resetButton: 'Καθαρισμός επιλογών',
     completedNote: 'Η υπόσχεσή σου είναι έτοιμη! Μπορείς να τη διαβάσεις ή να αλλάξεις επιλογές όποτε θέλεις.',
     actions: [
